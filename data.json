@@ -1,0 +1,21 @@
+{
+  "profile": {
+    "name": "Baraa Pratama",
+    "role": "Frontend Developer",
+    "location": "Jakarta, Indonesia",
+    "email": "baraaprtm@gmail.com",
+    "socials": {
+      "github": "https://github.com/baraaprtm",
+      "instagram": "https://www.instagram.com/baraaprtm_"
+    }
+  },
+  "skills": ["HTML5/CSS3", "JavaScript", "React", "Tailwind", "Git", "Figma"],
+  "projects": [
+    { "id": 1, "title": "Coffee Shop", "tags": ["HTML5", "CSS3", "JS"], "desc": "A modern coffee shop website.", "image": "assets/images/project/coffee-shop.png", "link": "https://baraaprtm.github.io/Coffee-Shop/", "type": "live" },
+    { "id": 2, "title": "CI4Login", "tags": ["PHP", "CI4"], "desc": "Secure auth system.", "image": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?auto=format&fit=crop&w=600&q=80", "link": "https://github.com/baraaprtm/ci4login.git", "type": "code" },
+    { "id": 3, "title": "Flexbox Animation", "tags": ["CSS", "Interactive"], "desc": "Educational tool.", "image": "assets/images/project/animation-flexbox.png", "link": "https://baraaprtm.github.io/Flexbox-Animation/", "type": "live" },
+    { "id": 4, "title": "Landing Page", "tags": ["UI/UX"], "desc": "High conversion design.", "image": "assets/images/project/landing-page.png", "link": "https://baraaprtm.github.io/landing-page/", "type": "live" },
+    { "id": 5, "title": "Whack-a-Mole", "tags": ["Game"], "desc": "Browser game.", "image": "assets/images/project/whack-a-mole.png", "link": "https://baraaprtm.github.io/Pukul-Tikus-Tanah/", "type": "live" },
+    { "id": 6, "title": "Company Profile", "tags": ["B2B"], "desc": "Corporate website.", "image": "assets/images/project/company-profile.png", "link": "https://baraaprtm.github.io/Company-Profile/", "type": "live" }
+  ]
+}
